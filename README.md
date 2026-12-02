@@ -1,6 +1,6 @@
 # Hi, I'm Oliver 👋
 
-I'm a second-year Computer Science student at Liverpool John Moores University, interested in software development and data analysis. I'm currently looking for a placement year.
+I'm a second-year Computer Science student at Liverpool John Moores University, interested in software development and data analysis. I'm currently looking for a graduate role.
 
 **Tech I work with:** TypeScript, JavaScript, React, Next.js, PHP, Python, R, SQL
 
